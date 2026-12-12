@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="64" fill="#000000"/>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#ffd5e8" stroke-opacity="0.35" stroke-width="2.5"/>
+  <text
+    x="64"
+    y="74"
+    text-anchor="middle"
+    fill="#ffd5e8"
+    font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+    font-weight="800"
+    font-size="32"
+    letter-spacing="-2.2"
+  >EMPI</text>
+</svg>
