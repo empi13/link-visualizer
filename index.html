@@ -31,22 +31,8 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Visibile solo in modalità modifica (?edit=1 o Shift+E) -->
-  <button
-    type="button"
-    id="manage-toggle"
-    class="manage-btn"
-    aria-label="Gestisci link"
-    title="Modifica link (modalità proprietario)"
-    hidden
-  >
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 5v14M5 12h14" />
-    </svg>
-    <span>Gestisci</span>
-  </button>
-
-  <main class="stage" aria-label="Profilo EMPI">
+  
+    <main class="stage" aria-label="Profilo EMPI">
     <!-- 1. Immagine profilo tonda -->
     <section class="profile-avatar-wrap" aria-label="Immagine profilo">
       <div id="avatar-slot" class="avatar-slot" role="img" aria-label="Immagine profilo EMPI">
@@ -71,77 +57,6 @@
       <ul id="links-grid" class="links-grid"></ul>
     </nav>
   </main>
-
-  <!-- Pannello di gestione proprietario (?edit=1) -->
-  <div id="editor-modal" class="modal-backdrop" hidden>
-    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div class="modal-header">
-        <h2 id="modal-title">Gestisci Sito</h2>
-        <button type="button" id="modal-close" class="icon-close" aria-label="Chiudi">&times;</button>
-      </div>
-
-      <p class="editor-hint">
-        Le modifiche qui vengono salvate in bozza. Per pubblicarle per tutti su GitHub Pages, usa <strong>Copia</strong> o <strong>Scarica config.js</strong> e sostituisci il file nel repository.
-      </p>
-
-      <form id="add-link-form" class="add-form">
-        <div class="form-row">
-          <label>
-            <span>Nome piattaforma</span>
-            <input type="text" id="input-title" placeholder="es. SoundCloud" required maxlength="24" />
-          </label>
-          <label>
-            <span>Sottotitolo (opz.)</span>
-            <input type="text" id="input-subtitle" placeholder="es. Nuove tracce" maxlength="32" />
-          </label>
-        </div>
-
-        <div class="form-row">
-          <label class="grow">
-            <span>URL di destinazione</span>
-            <input type="url" id="input-url" placeholder="https://soundcloud.com/..." required />
-          </label>
-          <label>
-            <span>Icona</span>
-            <select id="input-icon">
-              <option value="soundcloud">SoundCloud</option>
-              <option value="spotify">Spotify</option>
-              <option value="applemusic">Apple Music</option>
-              <option value="youtube">YouTube</option>
-              <option value="instagram">Instagram</option>
-              <option value="tiktok">TikTok</option>
-              <option value="bandcamp">Bandcamp</option>
-              <option value="music">Musica / Beat</option>
-              <option value="mail">Email</option>
-              <option value="link">Link generico</option>
-            </select>
-          </label>
-        </div>
-
-        <label class="checkbox-row">
-          <input type="checkbox" id="input-featured" />
-          <span>Evidenzia come link principale</span>
-        </label>
-
-        <button type="submit" class="primary-action">Aggiungi link</button>
-      </form>
-
-      <div class="modal-divider"></div>
-
-      <div class="saved-list-header">
-        <span>Ordine e link attivi</span>
-        <button type="button" id="reset-links" class="text-btn">Ripristina da config.js</button>
-      </div>
-      <ul id="editor-links-list" class="editor-list"></ul>
-
-      <div class="modal-divider"></div>
-
-      <div class="export-actions">
-        <button type="button" id="copy-config" class="secondary-action">Copia config.js</button>
-        <button type="button" id="download-config" class="primary-action">Scarica config.js</button>
-      </div>
-    </div>
-  </div>
 
   <script src="./config.js"></script>
   <script src="./app.js"></script>
