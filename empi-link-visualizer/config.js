@@ -1,11 +1,7 @@
-/**
- * EMPI — Configurazione Sito Ufficiale
- * Aggiorna questo file (o usa ?edit=1 e scarica config.js) prima di fare push su GitHub.
- */
 window.EMPI_CONFIG = {
   name: "EMPI",
-  description: "EMPI — Music Producer. Tutti i link ufficiali e le ultime uscite.",
-  // Carica la tua foto in assets/ (es. "assets/profile.jpg") e inserisci qui il percorso:
+  description: "EMPI — All official links",
+  // profile image add later
   avatarUrl: "",
   links: [
     {
